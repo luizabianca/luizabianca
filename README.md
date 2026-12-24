@@ -1,4 +1,9 @@
-# 👩🏻‍💻 Luiza Bianca
+# 👩🏽‍💻 Luiza Bianca
+Sou estudante de Ciência da Computação na UERN e desenvolvedora front-end em formação. Transformo ideias em experiências digitais, unindo tecnologia, criatividade e atenção aos detalhes.
+
+📫 [LinkedIn](https://www.linkedin.com/in/bianca-linhares-b13762410/)
+
+---
 
 ### 🤖 Linguagens e Tecnologias
 
